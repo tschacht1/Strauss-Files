@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel><title>Strauss: Xenophon, winter 1963</title><link>https://leostrausscenter.uchicago.edu/xenophon-winter-1963-2/</link><language>en</language>
+<description>Leo Strauss, Xenophon, winter 1963. Audio of the course from the Leo Strauss Center at the University of Chicago (https://leostrausscenter.uchicago.edu/xenophon-winter-1963-2/). Transcript: https://wslamp70.s3.amazonaws.com/leostrauss/pdf/Xenophon_1963_1.pdf Personal feed; audio is streamed from the Center's own files.</description><itunes:author>Leo Strauss</itunes:author><itunes:type>serial</itunes:type><itunes:explicit>false</itunes:explicit>
+<item><title>Lecture 1</title><description>Xenophon, winter 1963. Original file: 01 Seminar on Xenophon 1 - 1963.mp3</description>
+<enclosure url="https://wslamp70.s3.amazonaws.com/leostrauss/s3fs-public/courses/01%20Seminar%20on%20Xenophon%201%20-%201963.mp3" length="0" type="audio/mpeg"/><guid isPermaLink="false">xenophon-winter-1963-2-1</guid>
+<pubDate>Tue, 01 Jan 1963 12:00:00 +0000</pubDate><itunes:episode>1</itunes:episode><itunes:episodeType>full</itunes:episodeType></item>
+<item><title>Lecture 2</title><description>Xenophon, winter 1963. Original file: 02 Seminar on Xenophon 2 - 1963.mp3</description>
+<enclosure url="https://wslamp70.s3.amazonaws.com/leostrauss/s3fs-public/courses/02%20Seminar%20on%20Xenophon%202%20-%201963.mp3" length="0" type="audio/mpeg"/><guid isPermaLink="false">xenophon-winter-1963-2-2</guid>
+<pubDate>Wed, 02 Jan 1963 12:00:00 +0000</pubDate><itunes:episode>2</itunes:episode><itunes:episodeType>full</itunes:episodeType></item>
+<item><title>Lecture 3</title><description>Xenophon, winter 1963. Original file: 03 Seminar on Xenophon 3 - 1963.mp3</description>
+<enclosure url="https://wslamp70.s3.amazonaws.com/leostrauss/s3fs-public/courses/03%20Seminar%20on%20Xenophon%203%20-%201963.mp3" length="0" type="audio/mpeg"/><guid isPermaLink="false">xenophon-winter-1963-2-3</guid>
+<pubDate>Thu, 03 Jan 1963 12:00:00 +0000</pubDate><itunes:episode>3</itunes:episode><itunes:episodeType>full</itunes:episodeType></item>
+<item><title>Lecture 4</title><description>Xenophon, winter 1963. Original file: 04 Seminar on Xenophon 4 - 1963.mp3</description>
+<enclosure url="https://wslamp70.s3.amazonaws.com/leostrauss/s3fs-public/courses/04%20Seminar%20on%20Xenophon%204%20-%201963.mp3" length="0" type="audio/mpeg"/><guid isPermaLink="false">xenophon-winter-1963-2-4</guid>
+<pubDate>Fri, 04 Jan 1963 12:00:00 +0000</pubDate><itunes:episode>4</itunes:episode><itunes:episodeType>full</itunes:episodeType></item>
+</channel></rss>

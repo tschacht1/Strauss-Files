@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel><title>Strauss: Rousseau, autumn 1962</title><link>https://leostrausscenter.uchicago.edu/rousseau-autumn-1962/</link><language>en</language>
+<description>Leo Strauss, Rousseau, autumn 1962. Audio of the course from the Leo Strauss Center at the University of Chicago (https://leostrausscenter.uchicago.edu/rousseau-autumn-1962/). Transcript: https://wslamp70.s3.amazonaws.com/leostrauss/pdf/Rousseau_1962_1.pdf Personal feed; audio is streamed from the Center's own files.</description><itunes:author>Leo Strauss</itunes:author><itunes:type>serial</itunes:type><itunes:explicit>false</itunes:explicit>
+<item><title>Lecture 1</title><description>Rousseau, autumn 1962. Original file: 01 Rousseau 1 - 1962.mp3</description>
+<enclosure url="https://wslamp70.s3.amazonaws.com/leostrauss/s3fs-public/courses/01%20Rousseau%201%20-%201962.mp3" length="0" type="audio/mpeg"/><guid isPermaLink="false">rousseau-autumn-1962-1</guid>
+<pubDate>Mon, 01 Jan 1962 12:00:00 +0000</pubDate><itunes:episode>1</itunes:episode><itunes:episodeType>full</itunes:episodeType></item>
+<item><title>Lecture 2</title><description>Rousseau, autumn 1962. Original file: 02 Rousseau 2 - 1962.mp3</description>
+<enclosure url="https://wslamp70.s3.amazonaws.com/leostrauss/s3fs-public/courses/02%20Rousseau%202%20-%201962.mp3" length="0" type="audio/mpeg"/><guid isPermaLink="false">rousseau-autumn-1962-2</guid>
+<pubDate>Tue, 02 Jan 1962 12:00:00 +0000</pubDate><itunes:episode>2</itunes:episode><itunes:episodeType>full</itunes:episodeType></item>
+<item><title>Lecture 3</title><description>Rousseau, autumn 1962. Original file: 03 Rousseau 3 - 1962.mp3</description>
+<enclosure url="https://wslamp70.s3.amazonaws.com/leostrauss/s3fs-public/courses/03%20Rousseau%203%20-%201962.mp3" length="0" type="audio/mpeg"/><guid isPermaLink="false">rousseau-autumn-1962-3</guid>
+<pubDate>Wed, 03 Jan 1962 12:00:00 +0000</pubDate><itunes:episode>3</itunes:episode><itunes:episodeType>full</itunes:episodeType></item>
+<item><title>Lecture 4</title><description>Rousseau, autumn 1962. Original file: 04 Rousseau 4 - 1962.mp3</description>
+<enclosure url="https://wslamp70.s3.amazonaws.com/leostrauss/s3fs-public/courses/04%20Rousseau%204%20-%201962.mp3" length="0" type="audio/mpeg"/><guid isPermaLink="false">rousseau-autumn-1962-4</guid>
+<pubDate>Thu, 04 Jan 1962 12:00:00 +0000</pubDate><itunes:episode>4</itunes:episode><itunes:episodeType>full</itunes:episodeType></item>
+</channel></rss>
